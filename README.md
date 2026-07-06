@@ -10,6 +10,10 @@ Este projeto foi desenvolvido como um desafio técnico da trilha de React. O obj
 * **Tipagem Estática:** Uso avançado de interfaces TypeScript para garantir a integridade dos dados durante operações matemáticas e evitar erros em tempo de execução.
 * **Clean Code:** Aplicação de princípios de componentização para garantir que cada botão e função da calculadora possuísse uma responsabilidade única.
 
+<div align="center">
+  <img src="src/assets/Captura%20de%20tela%202026-06-30%20201209.png" width="400px" />
+</div>
+
 ## 🛠 Tecnologias Utilizadas
 - [React](https://reactjs.org/)
 - [TypeScript](https://www.typescriptlang.org/)
